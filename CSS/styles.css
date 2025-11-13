@@ -1,0 +1,75 @@
+body {
+  background-color: #272b30;
+}
+.header img {
+  height: 10rem;
+}
+nav {
+  background-color: #3a497b;
+}
+nav img {
+  width: 15%;
+  object-fit: contain;
+}
+nav .nav-item li button {
+  color: white;
+}
+nav .nav-link {
+  --bs-nav-link-color: white;
+  --bs-nav-link-font-size: 0.8rem;
+}
+nav .nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+  --bs-nav-pills-link-active-color: rgb(0, 153, 204);
+}
+.nav-link:focus,
+.nav-link:hover {
+  --bs-nav-link-hover-color: rgb(0, 153, 204);
+}
+.games article {
+  background-color: #272b30;
+  filter: grayscale(0.7);
+  transition: all 0.4s;
+}
+.games article:hover {
+  filter: grayscale(0);
+  transform: scale(1.05);
+}
+.games article footer {
+  background-color: #272b2f;
+}
+.games footer span {
+  background-color: #32383e;
+  font-size: 0.7rem;
+}
+.loader {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: inline-block;
+  border-top: 4px solid #fff;
+  border-right: 4px solid transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+.loader::after {
+  content: "";
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border-left: 4px solid #ff3d00;
+  border-bottom: 4px solid transparent;
+  animation: rotation 0.5s linear infinite reverse;
+}
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

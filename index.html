@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img src="images/imgi_1_wraper.webp" alt="" />
+    </header>
+    <nav
+      class="navbar navbar-expand-lg rounded-4 position-sticky top-0 z-1 w-75 mx-auto"
+    >
+      <div class="container">
+        <div class="d-flex gap-2 align-items-center">
+          <img src="images/imgi_2_logo-sm.webp" alt="" />
+          <p class="navbar-brand text-white fs-4 fst-italic mb-0">
+            GAME REVIEWS
+          </p>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="nav nav-pills ms-auto" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link active bg-transparent"
+                id="pills-mmorpg-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-mmorpg"
+                type="button"
+                role="tab"
+                aria-controls="pills-mmorpg"
+                aria-selected="true"
+              >
+                MMORPG
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link bg-transparent"
+                id="pills-shooter-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-shooter"
+                type="button"
+                role="tab"
+                aria-controls="pills-shooter"
+                aria-selected="false"
+              >
+                SHOOTER
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link bg-transparent"
+                id="pills-sailing-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-sailing"
+                type="button"
+                role="tab"
+                aria-controls="pills-sailing"
+                aria-selected="false"
+              >
+                SAILING
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link bg-transparent"
+                id="pills-permadeath-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-permadeath"
+                type="button"
+                role="tab"
+                aria-controls="pills-permadeath"
+                aria-selected="false"
+              >
+                PERMADEATH
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link bg-transparent"
+                id="pills-superhero-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-superhero"
+                type="button"
+                role="tab"
+                aria-controls="pills-superhero"
+                aria-selected="false"
+              >
+                SUPERHERO
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link bg-transparent"
+                id="pills-pixel-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-pixel"
+                type="button"
+                role="tab"
+                aria-controls="pills-pixel"
+                aria-selected="false"
+              >
+                PIXEL
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="pt-5 games">
+      <div class="container">
+        <div class="alert alert-danger w-75 mx-auto d-none alert1"></div>
+        <div class="tab-content text-white" id="pills-tabContent">
+          <div
+            class="tab-pane fade show active"
+            id="pills-mmorpg"
+            role="tabpanel"
+            aria-labelledby="pills-mmorpg-tab"
+            tabindex="0"
+          >
+            <div class="row gy-3" id="mmorpgGames"></div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-shooter"
+            role="tabpanel"
+            aria-labelledby="pills-shooter-tab"
+            tabindex="0"
+          >
+            <div class="row gy-3" id="shooterGames"></div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-sailing"
+            role="tabpanel"
+            aria-labelledby="pills-sailing-tab"
+            tabindex="0"
+          >
+            <div class="row gy-3" id="sailingGames"></div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-permadeath"
+            role="tabpanel"
+            aria-labelledby="pills-permadeath-tab"
+            tabindex="0"
+          >
+            <div class="row gy-3" id="permadeathGames"></div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-superhero"
+            role="tabpanel"
+            aria-labelledby="pills-superhero-tab"
+            tabindex="0"
+          >
+            <div class="row gy-3" id="superheroGames"></div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="pills-pixel"
+            role="tabpanel"
+            aria-labelledby="pills-pixel-tab"
+            tabindex="0"
+          >
+            <div class="row gy-3" id="pixelGames"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="game-details text-white d-none">
+      <div class="container">
+        <div class="alert alert-danger w-75 mx-auto d-none alert2"></div>
+        <div class="d-flex justify-content-between align-items-center">
+          <h1>Details Game</h1>
+          <button type="button" class="clostBtn bg-transparent border-0">
+            <i class="fa-solid fa-close fs-2 text-secondary"></i>
+          </button>
+        </div>
+        <div class="row gy-3 pt-4" id="gameDetails"></div>
+      </div>
+    </section>
+    <section
+      id="loader"
+      class="bg-dark bg-opacity-75 d-none justify-content-center align-items-center position-fixed z-1 top-0 bottom-0 start-0 end-0"
+    >
+      <span class="loader"></span>
+    </section>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script type="module" src="JS/index.js"></script>
+  </body>
+</html>
